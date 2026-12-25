@@ -1,5 +1,5 @@
 # Dev dependencies for debugging, lint, formatting.
-debugpy==1.8.22
+debugpy==1.8.23
 ruff==0.17.3
 pylint-odoo==10.0.12
 pre-commit==4.7.0
