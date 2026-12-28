@@ -6,7 +6,7 @@
 
 # Update Odoo: change the dated tag and its digest (docker buildx imagetools inspect odoo:20.0)
 
-ARG ODOO_IMAGE=odoo:20.0-20260926@sha256:cdd83e8359b3e8c357895d476396c05021fed9975bf420f353bab25fcaed1533
+ARG ODOO_IMAGE=odoo:20.0-20261223@sha256:839a056252415d56c130ac520c2fdb0cca2d851ad6c9d5f5eccce94f047aa5be
 
 ########################################################################
 FROM ${ODOO_IMAGE} AS runtime
